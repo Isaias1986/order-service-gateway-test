@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-parent</artifactId>
+    <version>3.5.5</version>
+    <relativePath/>
+  </parent>
+
+  <groupId>com.order.app</groupId>
+  <artifactId>order-microservice</artifactId>
+  <version>1.0-SNAPSHOT</version>
+  <name>order-microservice</name>
+  <!-->
+      Indica que es un contenedor de proyectos.
+  <-->
+  <packaging>pom</packaging>
+  <modules>
+    <module>order-gateway</module>
+    <module>order-eureka</module>
+    <module>order-config</module>
+  </modules>
+
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <maven.compiler.source>17</maven.compiler.source>
+    <maven.compiler.tarjet>17</maven.compiler.tarjet>
+  </properties>
+
+  <!-->
+      Dependencias generales que todos los microservicios heradan
+  <-->
+  <dependencies>
+  </dependencies>
+
+  <build>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <groupId>org.springframework.boot</groupId>
+          <artifactId>spring-boot-maven-plugin</artifactId>
+          <version>3.5.5</version>
+        </plugin>
+      </plugins>
+    </pluginManagement>
+  </build>
+</project>
